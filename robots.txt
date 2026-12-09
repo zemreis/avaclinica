@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Projeto de portefólio. A ALVA é uma clínica fictícia e os contactos
+# apresentados no site são ilustrativos. O site não tem áreas privadas
+# nem parâmetros de pesquisa que devam ser excluídos da indexação.
